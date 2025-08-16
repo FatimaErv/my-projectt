@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+    background: linear-gradient(#001, #113);
+    overflow: hidden;
+    height: 100vh;
+}
+
+.snowflake{
+    position: absolute;
+    color: white;
+    font-size: 14px;
+    user-select: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to{
+        transform: translateY(100vh);
+        opacity: 0.3;
+    }
+}
